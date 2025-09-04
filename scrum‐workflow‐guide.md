@@ -23,9 +23,9 @@ We organize work into four levels:
 Every issue must have a **Label** (purpose) and a **Type** (nature).
 
 ### Labels
-- `epic`          → For Epics  
-- `userstory`     → For User Stories  
-- `task`          → For Tasks / Subtasks  
+- `epic`          → Release of a certain feature
+- `userstory`     → Feature requirement in terms of user story 
+- `task`          → Small piece of works  
 - `quickfix`      → For small changes & fixes
 - `documentation` → For docs-related work  
 
