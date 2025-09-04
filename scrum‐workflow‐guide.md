@@ -23,16 +23,16 @@ We organize work into four levels:
 Every issue must have a **Label** (purpose) and a **Type** (nature).
 
 ### Labels
-- `epic` → For Epics  
-- `userstory` → For User Stories  
-- `task` → For Tasks / Subtasks  
-- `quickfix` → For small changes & fixes
+- `epic`          → For Epics  
+- `userstory`     → For User Stories  
+- `task`          → For Tasks / Subtasks  
+- `quickfix`      → For small changes & fixes
 - `documentation` → For docs-related work  
 
 ### Types
 - `Feature` → For User Stories  
-- `Task` → For standalone tasks or subtasks  
-- `Bug` → For bug fixes
+- `Task`    → For standalone tasks or subtasks  
+- `Bug`     → For bug fixes
 
 ### Mapping Rules
 
@@ -63,11 +63,11 @@ Issues must be assigned a **priority**:
 
 We track work using these columns:
 
-1. **To Do** → Backlog items planned for the sprint  
-2. **In Progress** → User Stories currently being worked on  
-3. **In Active** → Tasks/Subtasks under development  
+1. **To Do**            → Backlog items planned for the sprint  
+2. **In Progress**      → User Stories currently being worked on  
+3. **In Active**        → Tasks/Subtasks under development  
 4. **Testing & Review** → Work under PR & peer/senior review  
-5. **Done** → Completed and approved work  
+5. **Done**             → Completed and approved work  
 
 ---
 
